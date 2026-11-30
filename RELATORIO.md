@@ -68,5 +68,5 @@ Não foi feita uma revisão formal usando a Skill `code-review`. O diff foi conf
 ## Repositório e estado da entrega
 
 - Repositório: https://github.com/RyanRoriz/Task-menager-copilot-java
-- Os filtros foram publicados no GitHub na branch `main`.
-- O tema escuro e a tradução dos rótulos de status estão no diretório local, mas ainda não foram commitados nem enviados ao GitHub.
+- Os filtros, o tema escuro e os rótulos de status em português estão publicados no GitHub na branch `main`.
+- O repositório contém o código-fonte; a aplicação não está implantada em um serviço de hospedagem pública. `http://localhost:8080` funciona somente na máquina onde o servidor está rodando.
