@@ -2,7 +2,7 @@
 
 ## Integrantes
 
-- RyanRoriz (`@RyanRoriz`, usuário do GitHub). Completar com o nome completo e incluir outros integrantes, se aplicável.
+- RyanRoriz `@RyanRoriz`
 
 ## Prompts utilizados
 
